@@ -4,6 +4,11 @@ A responsive weather forecasting web application built using **React** and the *
 
 ---
 
+## Live Demo:
+https://weather-forecasting-api-rwn6.vercel.app/
+
+---
+
 ## 🚀 Features
 
 - 🌍 Search weather by city name
